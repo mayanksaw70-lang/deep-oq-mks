@@ -27,3 +27,4 @@ scipy>=1.11
 openai
 trimesh
 edge-tts
+segno
